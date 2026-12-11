@@ -40,6 +40,7 @@ module shift_reg (
  
     
 Testbench Program
+```
 // gedit tb6.v
  
 module tb6;
@@ -90,6 +91,7 @@ module tb6;
         #20 $finish;
     end
     ```
+```
 
 
 
