@@ -166,7 +166,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ●	How would you modify the design to shift right instead of left?
 
-●	How would you convert this SIPO register into a Serial-In Serial-Out (SISO) register?
+●	How would you convert this SIPO register into a Serial-In Serial-Out (SISO) register?m
 
 ●	What is the purpose of the asynchronous reset in this design?
 
